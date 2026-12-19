@@ -23,8 +23,8 @@
       }
     });
 
-    mobileNav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", closeMenu);
+    document.addEventListener("click", (event) => {
+      if (!mobileNav.hidden && !menuToggle.contains(event.target)) closeMenu();
     });
 
     document.addEventListener("keydown", (event) => {
@@ -56,6 +56,7 @@
       if (!isOpen) {
         trigger.setAttribute("aria-expanded", "true");
         panel.hidden = false;
+        trigger.scrollIntoView({ block: "nearest" });
       }
     });
   });
@@ -158,7 +159,7 @@
 
     [nomeInput, telefoneInput, emailInput].forEach((input) => {
       if (!input) return;
-      input.addEventListener("blur", () => {
+      input.addEventListener("input", () => {
         if (input.getAttribute("aria-invalid") === "true") {
           validateForm();
         }
@@ -180,7 +181,7 @@
       const modalidade = modalidadeEl ? modalidadeEl.value : "Online (videoconferência)";
       const mensagem = mensagemInput ? mensagemInput.value.trim() : "";
 
-      confirmationSummary.textContent = `${nome}, registramos seu pedido sobre ${assunto.toLowerCase()} na modalidade ${modalidade.toLowerCase()}. Retornaremos pelo número ${telefone} em até um dia útil.`;
+      confirmationSummary.textContent = `${nome}, você escolheu uma consulta sobre ${assunto.toLowerCase()} na modalidade ${modalidade.toLowerCase()}. Seu telefone para retorno é ${telefone}.`;
 
       const whatsappLines = [
         `Olá, meu nome é ${nome}.`,
