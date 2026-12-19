@@ -475,7 +475,7 @@ textarea {
 
 .practice-list {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   margin-top: clamp(2rem, 3vw, 3.25rem);
 }
 
@@ -499,7 +499,7 @@ textarea {
   flex-direction: column;
   align-items: center;
   gap: 1.25rem;
-  padding: 0.25rem 1.25rem;
+  padding: 0.25rem 1rem;
   background: transparent;
   border: 0;
   cursor: pointer;
@@ -517,7 +517,7 @@ textarea {
 }
 
 .practice-name {
-  font: 400 clamp(1.3rem, 1.85vw, 1.7rem)/1.2 var(--font-serif);
+  font: 400 clamp(1.2rem, 1.55vw, 1.55rem)/1.2 var(--font-serif);
   letter-spacing: -0.02em;
   color: var(--color-navy);
 }
@@ -1043,7 +1043,7 @@ details[open] > .faq-question .disclosure-icon::after {
   }
 
   .practice-trigger {
-    padding-inline: 0.85rem;
+    padding-inline: 0.65rem;
   }
 
   .credential-row {
