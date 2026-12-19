@@ -1,5 +1,5 @@
 (() => {
-  const WHATSAPP_NUMBER = "5511999990000";
+  const WHATSAPP_NUMBER = "5534998380625";
 
   // Mobile navigation drawer
   const menuToggle = document.querySelector(".menu-toggle");
