@@ -1,15 +1,17 @@
 :root {
-  --color-alabaster: #f8f9f7;
-  --color-stone: #ecefe9;
-  --color-atlantic: #163832;
-  --color-atlantic-deep: #102a25;
-  --color-pine: #245249;
-  --color-ink: #1c2522;
-  --color-muted: #51605b;
-  --color-border: #d7dfd9;
-  --color-border-strong: #b9c5bd;
-  --color-on-dark: #f8f9f7;
-  --color-on-dark-muted: #c6d4ce;
+  --color-ground: #f8f9fb;
+  --color-surface: #eff2f7;
+  --color-navy: #0b163c;
+  --color-navy-deep: #050b24;
+  --color-navy-hover: #182a63;
+  --color-gold: #9a7a3e;
+  --color-gold-light: #cbb07c;
+  --color-ink: #10172e;
+  --color-muted: #4d5872;
+  --color-border: #d8dfe9;
+  --color-border-strong: #b6c2d6;
+  --color-on-dark: #f8f9fb;
+  --color-on-dark-muted: #c4cde0;
   --color-error: #9e2a2b;
 
   --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
@@ -38,7 +40,7 @@ html {
 
 body {
   margin: 0;
-  background-color: var(--color-alabaster);
+  background-color: var(--color-ground);
   color: var(--color-ink);
   font-family: var(--font-sans);
   font-size: 1rem;
@@ -76,17 +78,17 @@ textarea {
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-pine);
+  outline: 2px solid var(--color-navy-hover);
   outline-offset: 3px;
 }
 
 .contact-band :focus-visible,
 .site-footer :focus-visible {
-  outline-color: var(--color-on-dark);
+  outline-color: var(--color-gold-light);
 }
 
 .contact-form-panel :focus-visible {
-  outline-color: var(--color-pine);
+  outline-color: var(--color-navy-hover);
 }
 
 .skip-link {
@@ -95,7 +97,7 @@ textarea {
   left: 1rem;
   z-index: 100;
   padding: 0.75rem 1rem;
-  background-color: var(--color-atlantic);
+  background-color: var(--color-navy);
   color: var(--color-on-dark);
   border-radius: var(--radius-sm);
   text-decoration: none;
@@ -117,7 +119,7 @@ textarea {
   position: sticky;
   top: 0;
   z-index: 40;
-  background-color: rgba(248, 249, 247, 0.94);
+  background-color: rgba(248, 249, 251, 0.94);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--color-border);
 }
@@ -127,27 +129,19 @@ textarea {
   align-items: center;
   justify-content: space-between;
   gap: 1.5rem;
-  min-height: 4.75rem;
+  min-height: 5rem;
 }
 
 .brand {
   display: inline-flex;
-  align-items: baseline;
-  gap: 0.55rem;
+  align-items: center;
+  flex-shrink: 0;
   text-decoration: none;
 }
 
-.brand-name {
-  font-family: var(--font-serif);
-  font-size: 1.3rem;
-  font-weight: 500;
-  letter-spacing: -0.015em;
-  color: var(--color-ink);
-}
-
-.brand-role {
-  font-size: 0.9rem;
-  color: var(--color-muted);
+.brand-logo {
+  height: 2.65rem;
+  width: auto;
 }
 
 .site-nav {
@@ -166,7 +160,7 @@ textarea {
 
 .site-nav a:hover,
 .site-nav a:focus-visible {
-  color: var(--color-ink);
+  color: var(--color-navy);
 }
 
 .header-actions {
@@ -194,7 +188,7 @@ textarea {
   display: block;
   width: 1.15rem;
   height: 1.5px;
-  background-color: var(--color-ink);
+  background-color: var(--color-navy);
   transition: transform 200ms var(--ease-out);
 }
 
@@ -208,7 +202,7 @@ textarea {
 
 .mobile-nav {
   border-top: 1px solid var(--color-border);
-  background-color: var(--color-alabaster);
+  background-color: var(--color-ground);
 }
 
 .mobile-nav-inner {
@@ -255,12 +249,12 @@ textarea {
 }
 
 .button-primary {
-  background-color: var(--color-atlantic);
+  background-color: var(--color-navy);
   color: var(--color-on-dark);
 }
 
 .button-primary:hover {
-  background-color: var(--color-pine);
+  background-color: var(--color-navy-hover);
 }
 
 .button-ghost {
@@ -270,7 +264,7 @@ textarea {
 }
 
 .button-ghost:hover {
-  background-color: var(--color-stone);
+  background-color: var(--color-surface);
 }
 
 .button-full {
@@ -279,19 +273,19 @@ textarea {
 
 .text-link,
 .inline-link {
-  color: var(--color-atlantic);
+  color: var(--color-navy);
   font-weight: 500;
   text-decoration: underline;
-  text-decoration-color: var(--color-border-strong);
-  text-underline-offset: 0.28em;
-  text-decoration-thickness: 1px;
+  text-decoration-color: var(--color-gold);
+  text-underline-offset: 0.3em;
+  text-decoration-thickness: 1.25px;
   transition: color 180ms ease, text-decoration-color 180ms ease;
 }
 
 .text-link:hover,
 .inline-link:hover {
-  color: var(--color-pine);
-  text-decoration-color: var(--color-pine);
+  color: var(--color-navy-hover);
+  text-decoration-color: var(--color-navy-hover);
 }
 
 /* Hero */
@@ -316,13 +310,13 @@ textarea {
   line-height: 1.12;
   letter-spacing: -0.025em;
   max-width: 19.5ch;
-  color: var(--color-ink);
+  color: var(--color-navy);
 }
 
 .hero-lead {
   margin: 1.5rem 0 0;
   max-width: 54ch;
-  font-size: 1.08rem;
+  font-size: 1.07rem;
   line-height: 1.65;
   color: var(--color-muted);
 }
@@ -364,8 +358,9 @@ textarea {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
+  object-position: center top;
   border-radius: var(--radius-md);
-  background-color: var(--color-stone);
+  background-color: var(--color-surface);
 }
 
 /* Single calm page-load entrance */
@@ -393,11 +388,11 @@ textarea {
 
 .section {
   padding-block: var(--section-pad);
-  scroll-margin-top: 5rem;
+  scroll-margin-top: 5.25rem;
 }
 
-.section-stone {
-  background-color: var(--color-stone);
+.section-surface {
+  background-color: var(--color-surface);
 }
 
 .section-bordered {
@@ -411,7 +406,7 @@ textarea {
   font-weight: 400;
   line-height: 1.18;
   letter-spacing: -0.02em;
-  color: var(--color-ink);
+  color: var(--color-navy);
 }
 
 .section-title-light {
@@ -440,7 +435,7 @@ textarea {
 
 .sticky-col {
   position: sticky;
-  top: 6.25rem;
+  top: 6.5rem;
 }
 
 /* Practice areas accordion */
@@ -483,12 +478,12 @@ textarea {
   font-size: clamp(1.3rem, 2vw, 1.58rem);
   font-weight: 400;
   line-height: 1.25;
-  color: var(--color-ink);
+  color: var(--color-navy);
   transition: color 180ms ease;
 }
 
 .practice-trigger:hover .practice-name {
-  color: var(--color-pine);
+  color: var(--color-navy-hover);
 }
 
 .practice-summary {
@@ -514,7 +509,7 @@ textarea {
   left: 0;
   width: 100%;
   height: 1.5px;
-  background-color: var(--color-atlantic);
+  background-color: var(--color-gold);
   transition: transform 220ms var(--ease-out), opacity 180ms ease;
 }
 
@@ -545,7 +540,7 @@ details[open] > .faq-question .disclosure-icon::after {
 }
 
 .scannable-list li::marker {
-  color: var(--color-pine);
+  color: var(--color-gold);
 }
 
 .practice-cta {
@@ -580,7 +575,7 @@ details[open] > .faq-question .disclosure-icon::after {
   font-family: var(--font-serif);
   font-size: 1.85rem;
   line-height: 1;
-  color: var(--color-atlantic);
+  color: var(--color-gold);
 }
 
 .step-title {
@@ -589,7 +584,7 @@ details[open] > .faq-question .disclosure-icon::after {
   font-size: 1.35rem;
   font-weight: 400;
   line-height: 1.25;
-  color: var(--color-ink);
+  color: var(--color-navy);
 }
 
 .step-text {
@@ -623,9 +618,9 @@ details[open] > .faq-question .disclosure-icon::after {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  object-position: center 25%;
+  object-position: center;
   border-radius: var(--radius-md);
-  background-color: var(--color-stone);
+  background-color: var(--color-surface);
 }
 
 .media-caption {
@@ -687,7 +682,7 @@ details[open] > .faq-question .disclosure-icon::after {
   font-family: var(--font-serif);
   font-size: clamp(1.18rem, 1.7vw, 1.35rem);
   line-height: 1.3;
-  color: var(--color-ink);
+  color: var(--color-navy);
   cursor: pointer;
   list-style: none;
 }
@@ -701,7 +696,7 @@ details[open] > .faq-question .disclosure-icon::after {
 }
 
 .faq-question:hover {
-  color: var(--color-pine);
+  color: var(--color-navy-hover);
 }
 
 .faq-answer {
@@ -717,7 +712,7 @@ details[open] > .faq-question .disclosure-icon::after {
 /* Contact band */
 
 .contact-band {
-  background-color: var(--color-atlantic);
+  background-color: var(--color-navy);
   color: var(--color-on-dark);
 }
 
@@ -736,17 +731,17 @@ details[open] > .faq-question .disclosure-icon::after {
 
 .contact-channels {
   margin: 2.5rem 0 0;
-  border-top: 1px solid rgba(248, 249, 247, 0.18);
+  border-top: 1px solid rgba(203, 176, 124, 0.28);
 }
 
 .contact-channel {
   padding-block: 1.1rem;
-  border-bottom: 1px solid rgba(248, 249, 247, 0.18);
+  border-bottom: 1px solid rgba(203, 176, 124, 0.22);
 }
 
 .contact-channel dt {
   font-size: 0.88rem;
-  color: var(--color-on-dark-muted);
+  color: var(--color-gold-light);
 }
 
 .contact-channel dd {
@@ -758,16 +753,16 @@ details[open] > .faq-question .disclosure-icon::after {
 .contact-link {
   color: var(--color-on-dark);
   text-decoration: underline;
-  text-decoration-color: rgba(248, 249, 247, 0.42);
+  text-decoration-color: rgba(203, 176, 124, 0.55);
   text-underline-offset: 0.25em;
 }
 
 .contact-link:hover {
-  text-decoration-color: var(--color-on-dark);
+  text-decoration-color: var(--color-gold-light);
 }
 
 .contact-form-panel {
-  background-color: var(--color-alabaster);
+  background-color: var(--color-ground);
   color: var(--color-ink);
   border-radius: var(--radius-md);
   padding: clamp(1.5rem, 3.5vw, 2.5rem);
@@ -813,11 +808,11 @@ details[open] > .faq-question .disclosure-icon::after {
 }
 
 .form-input::placeholder {
-  color: #7c8984;
+  color: #7c8599;
 }
 
 .form-input:hover {
-  border-color: var(--color-pine);
+  border-color: var(--color-navy-hover);
 }
 
 .form-input[aria-invalid="true"] {
@@ -832,7 +827,7 @@ details[open] > .faq-question .disclosure-icon::after {
 
 .form-select {
   appearance: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%231c2522' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%230b163c' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 0.9rem center;
   padding-right: 2.5rem;
@@ -869,7 +864,7 @@ details[open] > .faq-question .disclosure-icon::after {
 }
 
 .radio-option input {
-  accent-color: var(--color-atlantic);
+  accent-color: var(--color-navy);
 }
 
 .field-error {
@@ -893,7 +888,7 @@ details[open] > .faq-question .disclosure-icon::after {
   font-family: var(--font-serif);
   font-size: 1.75rem;
   font-weight: 400;
-  color: var(--color-ink);
+  color: var(--color-navy);
 }
 
 .confirmation-text {
@@ -917,10 +912,10 @@ details[open] > .faq-question .disclosure-icon::after {
 /* Footer */
 
 .site-footer {
-  background-color: var(--color-atlantic-deep);
+  background-color: var(--color-navy-deep);
   color: var(--color-on-dark-muted);
-  border-top: 1px solid rgba(248, 249, 247, 0.14);
-  padding-block: 2.5rem;
+  border-top: 1px solid rgba(203, 176, 124, 0.2);
+  padding-block: 2.75rem;
 }
 
 .footer-inner {
@@ -928,22 +923,20 @@ details[open] > .faq-question .disclosure-icon::after {
   flex-wrap: wrap;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 1.5rem 3rem;
+  gap: 1.75rem 3rem;
 }
 
 .footer-legal {
   max-width: 58ch;
 }
 
-.footer-brand {
-  margin: 0;
-  font-family: var(--font-serif);
-  font-size: 1.15rem;
-  color: var(--color-on-dark);
+.footer-logo {
+  height: 2.35rem;
+  width: auto;
 }
 
 .footer-disclaimer {
-  margin: 0.5rem 0 0;
+  margin: 1rem 0 0;
   font-size: 0.87rem;
   line-height: 1.55;
 }
@@ -952,6 +945,7 @@ details[open] > .faq-question .disclosure-icon::after {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem 1.5rem;
+  padding-top: 0.35rem;
 }
 
 .footer-nav a {
@@ -963,6 +957,7 @@ details[open] > .faq-question .disclosure-icon::after {
 .footer-nav a:hover {
   color: var(--color-on-dark);
   text-decoration: underline;
+  text-decoration-color: var(--color-gold-light);
   text-underline-offset: 0.25em;
 }
 
@@ -981,11 +976,11 @@ details[open] > .faq-question .disclosure-icon::after {
   }
 
   .hero-media {
-    max-width: 520px;
+    max-width: 480px;
   }
 
   .about-media {
-    max-width: 460px;
+    max-width: 480px;
   }
 
   .steps-grid {
@@ -1002,6 +997,10 @@ details[open] > .faq-question .disclosure-icon::after {
 
   .menu-toggle {
     display: inline-flex;
+  }
+
+  .brand-logo {
+    height: 2.15rem;
   }
 
   .hero-facts {
